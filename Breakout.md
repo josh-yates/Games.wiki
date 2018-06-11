@@ -2,7 +2,7 @@
 
 ### Language: C++
 ### Program type: win32 application
-### Graphics: Direct2D
+### Graphics: Direct2D (`#include <d2d1.h>`)
 
 ## Overview:
 This is my first venture into game and graphics programming, so I chose breakout as it is simple in terms of physics and graphics. In the future I may make the graphics more appealing, but for now it will be simple circles and rectangles.
